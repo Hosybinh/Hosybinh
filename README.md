@@ -19,14 +19,13 @@
 
 <br/>
 
-<!-- 2. BENTO GRID: SPOTIFY NOW PLAYING & RANDOM DEV QUOTE -->
+<!-- 2. BENTO GRID: YOUTUBE MUSIC WIDGET & DEV QUOTE -->
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <h4><code>🎧 NOW PLAYING ON SPOTIFY</code></h4>
-      <!-- Thay YOUR_SPOTIFY_UID bằng UID của bạn tại spotify-github-profile.kittinanx.com -->
-      <a href="https://open.spotify.com/">
-        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xxxxxxxxxxxxxx&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=true&bar_color=38bdf8&bar_color_cover=true" width="100%" alt="Spotify Now Playing" />
+      <h4><code>🎵 YOUTUBE MUSIC ROTATION</code></h4>
+      <a href="https://music.youtube.com/">
+        <img src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/output/youtube-music-widget.svg" width="100%" alt="YouTube Music Widget" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
@@ -45,17 +44,17 @@
 
 <br/>
 
-<!-- 3. KỆ DANH HIỆU & THÀNH TỰU GITHUB (TROPHIES) -->
+<!-- 3. KỆ DANH HIỆU & THÀNH TỰU GITHUB (Dùng Mirror ổn định hết lỗi ?) -->
 <div align="center">
   <h3><code>🏆 ACHIEVEMENTS & TROPHIES</code></h3>
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Hosybinh&theme=tokyonight&no-frame=false&no-bg=false&margin-w=8&margin-h=8&column=6" width="98%" alt="GitHub Trophies"/>
+    <img src="https://trophy.ryglcloud.net/?username=Hosybinh&theme=tokyonight&no-frame=false&no-bg=false&margin-w=8&margin-h=8&column=6" width="98%" alt="GitHub Trophies"/>
   </a>
 </div>
 
 <br/>
 
-<!-- 4. KHỐI REPO GHIM (GIỮ NGUYÊN 2 REPO CỦA BẠN) -->
+<!-- 4. KHỐI REPO GHIM -->
 <div align="center">
   <h3><code>📌 PINNED REPOSITORIES</code></h3>
   <a href="https://github.com/Hosybinh/Module-Shadowrocket">
@@ -68,7 +67,7 @@
 
 <br/>
 
-<!-- 5. KHỐI DANH SÁCH DỰ ÁN & PHIÊN BẢN (GIỮ NGUYÊN 100%) -->
+<!-- 5. KHỐI DANH SÁCH DỰ ÁN & PHIÊN BẢN -->
 <div align="center">
   <h3><code>🚀 PROJECTS & MODULES</code></h3>
   <a href="https://github.com/Hosybinh/Module-Shadowrocket">
@@ -98,7 +97,7 @@
 
 <br/>
 
-<!-- 6. KHO VŨ KHÍ CÔNG NGHỆ (TECH STACK ICONS) -->
+<!-- 6. KHO VŨ KHÍ CÔNG NGHỆ -->
 <div align="center">
   <h3><code>⚡ CORE STACK & TOOLS</code></h3>
   <p>
@@ -108,9 +107,9 @@
 
 <br/>
 
-<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT & NGÔN NGỮ (3 THẺ ĐỒNG BỘ) -->
+<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT, NGÔN NGỮ & BIỂU ĐỒ NẾN -->
 <div align="center">
-  <h3><code>📊 TELEMETRY & ANALYTICS</code></h3>
+  <h3><code>📊 TELEMETRY & CANDLE ANALYTICS</code></h3>
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api?username=Hosybinh&show_icons=true&hide_title=true&hide_border=true&bg_color=0d1117&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Hosybinh&layout=donut&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 </div>
@@ -119,14 +118,14 @@
   <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hosybinh&hide_border=true&background=0d1117&stroke=30363d&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="Streak Stats" />
 </div>
 
-<!-- BIỂU ĐỒ SÓNG HOẠT ĐỘNG (ACTIVITY GRAPH) -->
+<!-- BIỂU ĐỒ NẾN CHỨNG KHOÁN (CANDLESTICK GRAPH) -->
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hosybinh&bg_color=0d1117&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <img width="98%" src="https://github-candles.vercel.app/api?username=Hosybinh&theme=dark&hide_border=true&bg_color=0d1117" alt="Contribution Candles"/>
 </div>
 
 <br/>
 
-<!-- 8. KHỐI BIỂU ĐỒ CONTRIBUTION ĐỘNG (SNAKE - GIỮ NGUYÊN) -->
+<!-- 8. KHỐI BIỂU ĐỒ CONTRIBUTION ĐỘNG (SNAKE) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hosybinh/Hosybinh/output/github-contribution-grid-snake-dark.svg" />
@@ -144,7 +143,7 @@
 
 <br/>
 
-<!-- 9. KHỐI CỔNG THÔNG TIN & MẠNG XÃ HỘI (GIỮ NGUYÊN 100%) -->
+<!-- 9. KHỐI CỔNG THÔNG TIN & MẠNG XÃ HỘI -->
 <div align="center">
   <h3><code>🌐 PORTAL & SOCIALS</code></h3>
   <a href="https://hosybinh.bond" target="_blank">
@@ -174,7 +173,7 @@
 
 <br/>
 
-<!-- 10. FOOTER SÓNG ĐỘNG ĐỒNG BỘ HEADER -->
+<!-- 10. FOOTER SÓNG ĐỘNG -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,55:1e1b4b,100:0d1117&height=110&section=footer" alt="Footer"/>
 </div>
