@@ -1,8 +1,8 @@
-name: Generate Snake Animation
+name: Generate Snake & YT Music
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 jobs:
@@ -12,13 +12,22 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate github-contribution-grid-snake.svg
+      - name: Generate Contribution Snake (Public + Private)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_SNAKE_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Generate YouTube Music Widget
+        uses: daeun503/generate-youtube-music-widget@v1
+        with:
+          playlist_id: "PLC2uFgeWpFx4"
+          theme: "default.svg"
+          output_path: "dist/youtube-music-widget.svg"
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
