@@ -19,14 +19,14 @@
 
 <br/>
 
-<!-- 2. YOUTUBE MUSIC ROTATION & DEV QUOTE (Xếp căn giữa full chiều ngang để không bị cắt chữ trên điện thoại) -->
+<!-- 2. YOUTUBE MUSIC ROTATION & DEV QUOTE (Căn giữa full chiều ngang chống cắt chữ) -->
 <div align="center">
   <h3><code>🎵 YOUTUBE MUSIC ROTATION</code></h3>
   <a href="https://music.youtube.com/playlist?list=PLC2uFgeWpFx4">
     <img src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/output/youtube-music-widget.svg" width="95%" alt="YouTube Music Widget" />
   </a>
   <br/><br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&bg_color=0d1117&border=true" width="95%" alt="Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight&bg_color=0d1117&border=true" width="95%" alt="Dev Quote" />
 </div>
 
 <br/>
@@ -101,9 +101,9 @@
 
 <br/>
 
-<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT, NGÔN NGỮ & BIỂU ĐỒ SÓNG -->
+<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT, NGÔN NGỮ & BIỂU ĐỒ 3D -->
 <div align="center">
-  <h3><code>📊 TELEMETRY & ANALYTICS</code></h3>
+  <h3><code>📊 TELEMETRY & 3D ANALYTICS</code></h3>
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api?username=Hosybinh&show_icons=true&hide_title=true&hide_border=true&bg_color=0d1117&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Hosybinh&layout=donut&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 </div>
@@ -112,9 +112,9 @@
   <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hosybinh&hide_border=true&background=0d1117&stroke=30363d&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="Streak Stats" />
 </div>
 
-<!-- BIỂU ĐỒ SÓNG HOẠT ĐỘNG (Thay thế cho link Contribution Candles đã chết) -->
+<!-- BIỂU ĐỒ ĐÓNG GÓP 3D ISOMETRIC -->
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hosybinh&bg_color=0d1117&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <img width="98%" src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Activity Graph" />
 </div>
 
 <br/>
