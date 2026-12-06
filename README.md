@@ -1,44 +1,90 @@
-<!-- Banner Terminal Glitch Động -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:090d16,50:1e1b4b,100:4f46e5&height=210&section=header&text=HOSYBINH&fontSize=55&fontColor=38bdf8&fontAlignY=42&desc=%3E_%20Vibe%20Coder%20%2F%2F%20Liquid%20Glass%20UI%20%2F%2F%20Hardware%20Modder&descAlignY=65&descSize=16&animation=twinkling" alt="Header"/>
+<!-- Header Tối Giản Chuẩn Apple / Editorial -->
+<div align="left">
+  <img align="right" width="140" src="https://github.com/Hosybinh.png" style="border-radius: 50%;" alt="Avatar"/>
+  
+  <h1>Hồ Sỹ Bình <code>@Hosybinh</code></h1>
+  <p>
+    <b>Vibe Coder · Web Interface Designer · Hardware Tinkerer</b><br/>
+    <sub>Củ Chi, TP. Hồ Chí Minh — Xây dựng giao diện web phong cách Liquid Glass, tự động hóa AI & mod phần cứng.</sub>
+  </p>
+
+  <p>
+    <a href="https://hosybinh.bond"><img src="https://img.shields.io/badge/hosybinh.bond-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
+    <a href="https://github.com/Hosybinh?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Hosybinh&label=Views&color=000000&style=flat-square" />
+  </p>
 </div>
 
-<!-- Dòng lệnh Terminal giả lập -->
+<br clear="all"/>
+
+---
+
+<!-- Bố cục 2 cột: Danh mục công việc & Trích dẫn ngẫu nhiên -->
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <h3>🧭 Không Gian Làm Việc</h3>
+      <ul>
+        <li><b>Web & UI:</b> Thiết kế hiệu ứng kính (Liquid Glass CSS), thanh điều hướng chuẩn iOS & triển khai qua Cloudflare.</li>
+        <li><b>AI & Automation:</b> Tích hợp Gemini API vào luồng phím tắt iOS Shortcuts xử lý hình ảnh & tác vụ nhanh.</li>
+        <li><b>Hardware & Audio:</b> Custom phím cơ (Monka 3067 Pro, Xinmeng M75), độ loa 1.5" DIY & mix nhạc 4-deck Rekordbox.</li>
+        <li><b>Định hướng:</b> Công nghệ Thông tin — Thiết kế vi mạch & Điện - Điện tử.</li>
+      </ul>
+    </td>
+    <td width="45%" valign="top">
+      <h3>💬 Dev Quote</h3>
+      <div align="center">
+        <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=transparent" width="100%" alt="Dev Quote"/>
+      </div>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- Kệ Danh Hiệu GitHub (Trophies) -->
 <div align="center">
-  <a href="https://hosybinh.bond">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&width=700&height=45&lines=root%40hosybinh%3A~%24+.%2Finit_vibe_coding.sh+--mode%3Dliquid-glass;root%40hosybinh%3A~%24+status%3A+building+cool+stuff+%26+modding+keyboards;root%40hosybinh%3A~%24+open+https%3A%2F%2Fhosybinh.bond" alt="Terminal" />
+  <h3>🏆 Thành Tựu & Huy Hiệu</h3>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=Hosybinh&theme=flat&no-frame=true&no-bg=true&margin-w=12&column=6" width="100%" alt="GitHub Trophies"/>
   </a>
 </div>
 
-<!-- Thanh trạng thái & Social tối giản -->
-<p align="center">
-  <a href="https://hosybinh.bond">
-    <img src="https://img.shields.io/badge/WEB-hosybinh.bond-6366f1?style=flat-square&logo=safari&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/ROLE-Vibe_Coder-a855f7?style=flat-square&logo=githubcopilot&logoColor=white" />
-  <img src="https://img.shields.io/badge/OS-macOS_%7C_Win10_%7C_iOS-0ea5e9?style=flat-square&logo=apple&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=Hosybinh&label=VIEWS&color=1e1b4b&style=flat-square" />
-</p>
+---
+
+<!-- Bảng Thống Kê & Ngôn Ngữ (Giao diện trong suốt - Transparent hòa vào nền GitHub) -->
+<div align="center">
+  <h3>📈 Hiệu Suất & Mã Nguồn</h3>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hosybinh&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hosybinh&layout=donut&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" />
+</div>
 
 <br/>
 
-<!-- Giao diện Terminal Neofetch (Bắt mắt & Đậm chất dev hơn JSON thông thường) -->
-<table>
-  <tr>
-    <td width="42%" align="center">
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXp1Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6Z3R6JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/L1R1tvI9svkIWwpVYr/giphy.gif" width="100%" alt="Cyberpunk Coding"/>
-    </td>
-    <td width="58%">
+<!-- Kho Lưu Trữ Ghim -->
+<div align="center">
+  <a href="https://github.com/Hosybinh/hosybinh.github.io">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hosybinh&repo=hosybinh.github.io&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
+  </a>
+  <a href="https://github.com/Hosybinh/Module-Shadowrocket">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Hosybinh&repo=Module-Shadowrocket&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
+  </a>
+</div>
 
-```yaml
-hosybinh@github
-----------------
-OS       : macOS Tahoe / Windows 10 LTSC / iOS
-Host     : THPT Trung Phú (TP.HCM)
-Kernel   : Vibe Coding & AI Workflows
-Uptime   : Since 2020 (Tricker -> Web -> Vibe)
-Shell    : Gemini API + iOS Shortcuts
-DE       : Apple Liquid Glass CSS
-Hardware : Monka 3067 Pro / Xinmeng M75 (Custom Mod)
-Audio    : Rekordbox 4-Deck / DIY 1.5" Speaker
-Focus    : IC Design & Electronics Engineering
+---
+
+<!-- Biểu đồ đóng góp 3D Isometric (Đẳng cự) -->
+<div align="center">
+  <h3>🧊 Biểu Đồ Đóng Góp 3D</h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hosybinh/Hosybinh/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hosybinh/Hosybinh/main/profile-3d-contrib/profile-gitblock.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph"/>
+  </picture>
+</div>
+
+<!-- Dải Tech Stack Tối Giản Ở Cuối -->
+<div align="center">
+  <br/>
+  <sub>HTML5 · CSS3 · JavaScript · Python · Git · Cloudflare · macOS · iOS Shortcuts</sub>
+</div>
