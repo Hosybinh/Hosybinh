@@ -6,7 +6,7 @@
 <!-- DÒNG CHỮ CHẠY TERMINAL ĐA DÒNG -->
 <div align="center">
   <a href="https://hosybinh.bond">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=650&height=38&lines=%3E_+100%25+AI+VIBE+CODE+%2F%2F+HOSYBINH;%3E_+APPLE+LIQUID+GLASS+CSS+%26+IOS+SHORTCUTS;%3E_+SHADOWROCKET+MODULES+%26+HARDWARE+MODS;%3E_+EXPLORING+AT+HTTPS%3A%2F%2FHOSYBINH.BOND" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=600&height=35&lines=%3E_+100%25+AI+VIBE+CODE+%2F%2F+HOSYBINH;%3E_+APPLE+LIQUID+GLASS+CSS+%26+IOS+SHORTCUTS;%3E_+SHADOWROCKET+MODULES+%26+HARDWARE+MODS;%3E_+EXPLORING+AT+HTTPS%3A%2F%2FHOSYBINH.BOND" alt="Typing SVG" />
   </a>
 </div>
 
@@ -19,21 +19,15 @@
 
 <br/>
 
-<!-- 2. BENTO GRID: YOUTUBE MUSIC WIDGET & DEV QUOTE -->
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <h4><code>🎵 YOUTUBE MUSIC ROTATION</code></h4>
-      <a href="https://music.youtube.com/">
-        <img src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/output/youtube-music-widget.svg" width="100%" alt="YouTube Music Widget" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <h4><code>💬 TERMINAL TRANSMISSION</code></h4>
-      <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&bg_color=0d1117&border=true" width="100%" alt="Dev Quote" />
-    </td>
-  </tr>
-</table>
+<!-- 2. YOUTUBE MUSIC ROTATION & DEV QUOTE (Xếp căn giữa full chiều ngang để không bị cắt chữ trên điện thoại) -->
+<div align="center">
+  <h3><code>🎵 YOUTUBE MUSIC ROTATION</code></h3>
+  <a href="https://music.youtube.com/playlist?list=PLC2uFgeWpFx4">
+    <img src="https://raw.githubusercontent.com/Hosybinh/Hosybinh/output/youtube-music-widget.svg" width="95%" alt="YouTube Music Widget" />
+  </a>
+  <br/><br/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&bg_color=0d1117&border=true" width="95%" alt="Dev Quote" />
+</div>
 
 <br/>
 
@@ -44,7 +38,7 @@
 
 <br/>
 
-<!-- 3. KỆ DANH HIỆU & THÀNH TỰU GITHUB (Dùng Mirror ổn định hết lỗi ?) -->
+<!-- 3. KỆ DANH HIỆU & THÀNH TỰU GITHUB -->
 <div align="center">
   <h3><code>🏆 ACHIEVEMENTS & TROPHIES</code></h3>
   <a href="https://github.com/ryo-ma/github-profile-trophy">
@@ -107,9 +101,9 @@
 
 <br/>
 
-<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT, NGÔN NGỮ & BIỂU ĐỒ NẾN -->
+<!-- 7. BẢNG PHÂN TÍCH HIỆU SUẤT, NGÔN NGỮ & BIỂU ĐỒ SÓNG -->
 <div align="center">
-  <h3><code>📊 TELEMETRY & CANDLE ANALYTICS</code></h3>
+  <h3><code>📊 TELEMETRY & ANALYTICS</code></h3>
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api?username=Hosybinh&show_icons=true&hide_title=true&hide_border=true&bg_color=0d1117&icon_color=38bdf8&text_color=c9d1d9&ring_color=38bdf8" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=Hosybinh&layout=donut&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 </div>
@@ -118,9 +112,9 @@
   <img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hosybinh&hide_border=true&background=0d1117&stroke=30363d&ring=38bdf8&fire=a855f7&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e" alt="Streak Stats" />
 </div>
 
-<!-- BIỂU ĐỒ NẾN CHỨNG KHOÁN (CANDLESTICK GRAPH) -->
+<!-- BIỂU ĐỒ SÓNG HOẠT ĐỘNG (Thay thế cho link Contribution Candles đã chết) -->
 <div align="center">
-  <img width="98%" src="https://github-candles.vercel.app/api?username=Hosybinh&theme=dark&hide_border=true&bg_color=0d1117" alt="Contribution Candles"/>
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hosybinh&bg_color=0d1117&color=38bdf8&line=a855f7&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 
 <br/>
