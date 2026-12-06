@@ -1,4 +1,4 @@
-name: Generate Snake & YT Music
+name: Generate Snake, YT Music & 3D Graph
 
 on:
   schedule:
@@ -12,47 +12,74 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate Contribution Snake (Public + Private)
+      - uses: actions/checkout@v4
+
+      - name: Generate Contribution Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GH_SNAKE_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Generate YouTube Music Card
+      - name: Generate Animated YouTube Music Card
         run: |
           mkdir -p dist
           python3 -c '
           import urllib.request, re, html, random
 
           url = "https://www.youtube.com/playlist?list=PLC2uFgeWpFx4"
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "vi-VN,vi;q=0.9,en;q=0.8"})
           try:
               page = urllib.request.urlopen(req).read().decode("utf-8", errors="ignore")
               titles = re.findall(r"\"title\":\{\"runs\":\[\{\"text\":\"(.*?)\"\}\]", page)
-              titles = [t for t in titles if len(t) > 2 and "YouTube" not in t]
-              song = html.escape(random.choice(titles[:15])) if titles else "Vibe Coding Lo-Fi Mix"
+              ignore = {"YouTube", "Playback", "Play all", "Shuffle", "Phát tất cả", "Trộn bài"}
+              titles = [t for t in titles if len(t) > 3 and not any(x in t for x in ignore)]
+              song = html.escape(random.choice(titles[:20])) if titles else "Vibe Coding Lo-Fi Mix"
           except Exception:
-              song = "YouTube Music Playlist"
+              song = "Vibe Coding Playlist"
 
-          svg = f"""<svg width="450" height="110" viewBox="0 0 450 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="450" height="110" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-            <circle cx="55" cy="55" r="30" fill="#ff0033" fill-opacity="0.15" stroke="#ff0033" stroke-width="2"/>
-            <polygon points="48,42 48,68 69,55" fill="#ff0033"/>
-            <text x="105" y="42" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="bold">YOUTUBE MUSIC • PLAYLIST ROTATION</text>
-            <text x="105" y="66" fill="#f0f6fc" font-family="sans-serif" font-size="15" font-weight="bold">{song[:36]}</text>
-            <text x="105" y="88" fill="#8b949e" font-family="monospace" font-size="11">ID: PLC2uFgeWpFx4 • Auto-Synced</text>
+          svg = f"""<svg width="460" height="115" viewBox="0 0 460 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <style>
+              @keyframes eq {{ 0%, 100% {{ height: 8px; y: 78px; }} 50% {{ height: 24px; y: 62px; }} }}
+              .b1 {{ animation: eq 0.8s ease-in-out infinite; }}
+              .b2 {{ animation: eq 0.6s ease-in-out infinite 0.2s; }}
+              .b3 {{ animation: eq 0.9s ease-in-out infinite 0.4s; }}
+              .b4 {{ animation: eq 0.7s ease-in-out infinite 0.1s; }}
+            </style>
+            <rect width="460" height="115" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+            <circle cx="55" cy="57" r="30" fill="#ff0033" fill-opacity="0.15" stroke="#ff0033" stroke-width="2"/>
+            <polygon points="48,44 48,70 69,57" fill="#ff0033"/>
+            <text x="102" y="38" fill="#38bdf8" font-family="monospace" font-size="11" font-weight="bold">YOUTUBE MUSIC • NOW ROTATING</text>
+            <text x="102" y="64" fill="#f0f6fc" font-family="sans-serif" font-size="15" font-weight="bold">{song[:34]}</text>
+            <text x="102" y="88" fill="#8b949e" font-family="monospace" font-size="11">PLAYLIST: PLC2uFgeWpFx4</text>
+            <rect class="b1" x="405" y="70" width="4" height="16" rx="2" fill="#38bdf8"/>
+            <rect class="b2" x="413" y="62" width="4" height="24" rx="2" fill="#a855f7"/>
+            <rect class="b3" x="421" y="68" width="4" height="18" rx="2" fill="#38bdf8"/>
+            <rect class="b4" x="429" y="64" width="4" height="22" rx="2" fill="#ff0033"/>
           </svg>"""
           with open("dist/youtube-music-widget.svg", "w", encoding="utf-8") as f:
               f.write(svg)
           '
 
-      - name: Push to output branch
+      - name: Push Snake & YT Music to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate 3D Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit 3D Graph
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          git commit -m "Update 3D graph" || exit 0
+          git push
